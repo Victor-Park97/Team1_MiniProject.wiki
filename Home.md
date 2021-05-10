@@ -1,1 +1,1 @@
-Welcome to the Team1_MiniProject wiki!
+# Mini Project의 주제 및 설명
