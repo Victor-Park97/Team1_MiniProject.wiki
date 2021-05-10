@@ -42,4 +42,27 @@
 
 > void ascendingSort(Student *s, int count); - 명부 오름차순 정렬
 
+## 완성된 함수
+
+- CRUD와 관련된 함수 먼저 만들었습니다
+
+> int selectMenu(); - 메뉴 선택
+
+> int writeStudent(Student *s); - 학생 추가
+
+> void readStudent(Student s); -  명부 읽기
+
+> void listStudent(Student *s, int count); - 전체 등록된 명부 출력
+
+> int selectStudentNo(Student *s, int count); - 선택된 학생 가져오기
+
+> int updateStudent(Student *s); - 명부 수정
+
+> int deleteStudent(Student *s); - 명부에 있는 학생 삭제
+
+## 결과 이미지
+
+![crud_screenshot1](https://github.com/21600285-JaehyunPark/Team1_MiniProject/blob/main/screenshots/CRUD_screencshot1.png?raw=true)
+
+![crud_screenshot2](https://github.com/21600285-JaehyunPark/Team1_MiniProject/blob/main/screenshots/CRUD_screenshot2.png?raw=true)
  
