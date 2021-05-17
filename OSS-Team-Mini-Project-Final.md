@@ -62,3 +62,13 @@ int loadData(Student *s); - 파일에서 명부 불러오기
 void descendingSort(Student *s, int count); - 명부 내림차순 정렬
 
 void ascendingSort(Student *s, int count); - 명부 오름차순 정렬
+
+## 스크린샷
+### 수정
+![](https://github.com/21600285-JaehyunPark/Team1_MiniProject/blob/main/screenshots/%EC%88%98%EC%A0%95.png?raw=true)
+### 실행, 정렬
+![](https://github.com/21600285-JaehyunPark/Team1_MiniProject/blob/main/screenshots/%EC%8B%A4%ED%96%89,%20%EC%A0%95%EB%A0%AC.png?raw=true)
+### 추가확인, 정렬
+![](https://github.com/21600285-JaehyunPark/Team1_MiniProject/blob/main/screenshots/%EC%B6%94%EA%B0%80%20%ED%99%95%EC%9D%B8,%20%EC%A0%95%EB%A0%AC.png?raw=true)
+### 추가, 삭제
+![](https://github.com/21600285-JaehyunPark/Team1_MiniProject/blob/main/screenshots/%EC%B6%94%EA%B0%80,%20%EC%82%AD%EC%A0%9C.png?raw=true)
